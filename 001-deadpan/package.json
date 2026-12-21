@@ -1,0 +1,7 @@
+{
+  "name": "deadpan-boogie",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "render": "bash render.sh" },
+  "dependencies": { "@napi-rs/canvas": "0.1.100" }
+}
